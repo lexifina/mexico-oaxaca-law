@@ -3,8 +3,7 @@ CAPÍTULO I
 DEL TRIBUNAL ELECTORAL DEL ESTADO DE OAXACA
 (ADICIONADO, P.O. 30 DE JUNIO DE 2015)
 ARTICULO 114 BIS. El Tribunal Electoral del Estado de Oaxaca, es un órgano especializado, autónomo en su funcionamiento e independiente en sus decisiones, es la máxima autoridad jurisdiccional en materia electoral del Estado de Oaxaca y tendrá las siguientes atribuciones:
-(REFORMADA, P.O. 14 DE MARZO DE 2025)
-I. Conocer de los recursos y medios de impugnación que se interpongan respecto de las elecciones de Gobernador o Gobernadora del Estado, Diputados o Diputadas, Magistradas o Magistrados, Juezas o Jueces de primera instancia y laborales, y Concejales de los Ayuntamientos por los regímenes de partidos políticos y de sistemas normativos indígenas, de la revocación de mandato del Gobernador del Estado, así como de todas las demás controversias que determine la ley respectiva;
+I.- Conocer de los recursos y medios de impugnación que se interpongan respecto de las elecciones de Gobernador del Estado, Diputados y Concejales de los Ayuntamientos por los regímenes de partidos políticos y de sistemas normativos indígenas, de la revocación de mandato el (sic) Gobernador del Estado, así como de todas las demás controversias que determine la ley respectiva;
 II. Resolver en única instancia las impugnaciones que se presenten en contra de la elección de Gobernador del Estado;
 III. Realizar el cómputo final y la calificación de la elección de Gobernador del Estado, una vez resueltas las impugnaciones que se hubieren interpuesto sobre la misma, o cuando se tenga constancia de que no se presentó ningún recurso, procediendo a formular la declaratoria de Gobernador electo, respecto del candidato que hubiese obtenido el mayor número de votos, comunicándolo a la Legislatura para difundirlo mediante Bando Solemne y por otros medios idóneos;
 IV. Resolver los procedimientos especiales sancionadores instruidos por el Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca, en los términos previstos en la Ley General de Instituciones y Procedimientos Electorales y la ley;
@@ -14,12 +13,9 @@ a) Se exceda el gasto de campaña en un cinco por ciento del monto total autoriz
 b) Se compre o adquiera cobertura informativa o tiempos en radio y televisión, fuera de los supuestos previstos en la Ley.
 (REFORMADO, P.O. 30 DE MAYO DE 2020)
 c) Se reciban o utilicen recursos de procedencia ilícita o recursos públicos en las campañas;
-(REFORMADO, P.O. 27 DE JUNIO DE 2026)
-d) Se acredite violencia política contra las mujeres en razón de género;
-(ADICIONADO, P.O. 27 DE JUNIO DE 2026)
-e) Se acrediten actos de intervención o injerencia extranjera que influyan en los resultados electorales; y
-(REFORMADO, P.O. 27 DE JUNIO DE 2026)
-f) Las demás causas previstas en esta Constitución y las causas expresamente establecidas en la Ley.
+(ADICIONADO, P.O. 30 DE MAYO DE 2020)
+d) Se acredite violencia política contra las mujeres en razón de género, y
+e) Las demás causas previstas en esta Constitución y por las causas expresamente establecidas en la Ley.
 VII. Dichas violaciones deberán acreditarse de manera objetiva y material. Se presumirá que las violaciones son determinantes cuando la diferencia entre la votación obtenida entre el primero y el segundo lugar sea menor al cinco por ciento. En caso de nulidad de la elección, se convocará a una elección extraordinaria, en la que no podrá participar la persona sancionada.
 (REFORMADA, P.O. 27 DE DICIEMBRE DE 2022)
 VIII. Resolver los medios de impugnación que se presenten para controvertir los resultados de los procesos de revocación de mandato, así como las determinaciones del Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca, sobre la misma materia, de acuerdo con lo previsto en los artículos. 25 apartado D, y 114 BIS fracción I, de esta Constitución; realizar el cómputo final de la votación del proceso de revocación de mandato, una vez resueltas todas las impugnaciones que se hubieren interpuesto; emitir la declaratoria de validez de la revocación de mandato, y las demás que disponga la ley de la materia; y
